@@ -1,0 +1,277 @@
+:host {
+    display: block;
+}
+
+/* ── Section cards ──────────────────────────────────────── */
+.section-card {
+    border-radius: 0.5rem;
+    border: 1px solid #e5e5e5;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+    transition: box-shadow 0.2s ease;
+    background: #fafbfc;
+}
+
+.section-card:hover {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    font-weight: 600;
+    color: #16325c;
+    border-bottom: 1px solid #e5e5e5;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1rem;
+    gap: 0.25rem;
+}
+
+.filter-hint {
+    margin-left: auto;
+    font-size: 0.75rem;
+    font-weight: 400;
+    color: #706e6b;
+    background: #f3f2f2;
+    padding: 0.15rem 0.6rem;
+    border-radius: 1rem;
+    border: 1px solid #e5e5e5;
+}
+
+/* ── Filter rows ────────────────────────────────────────── */
+.filter-row {
+    border: 1px solid #e0e5ee;
+    border-radius: 0.5rem;
+    background: #ffffff;
+    padding: 0.75rem;
+    transition: box-shadow 0.15s ease;
+}
+
+.filter-row:hover {
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.07);
+}
+
+.filter-row-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 0.6rem;
+}
+
+.filter-row-label {
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #0070d2;
+}
+
+/* 3-column grid inside each filter row */
+.filter-grid {
+    display: grid;
+    grid-template-columns: 2fr 1.6fr 2fr;
+    gap: 0.75rem;
+    align-items: start;
+}
+
+.filter-col {
+    min-width: 0;
+    /* prevent overflow */
+}
+
+/* ── Value states ───────────────────────────────────────── */
+
+/* When IS_NULL / IS_NOT_NULL → no value needed */
+.value-not-needed {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    height: 2.25rem;
+    /* align with other inputs */
+    margin-top: 1.55rem;
+    /* match SLDS label height */
+    padding: 0 0.5rem;
+    background: #ecfdf3;
+    border: 1px solid #4bca81;
+    border-radius: 0.375rem;
+    font-size: 0.78rem;
+    color: #027e46;
+    font-weight: 500;
+}
+
+/* When operator not yet chosen */
+.value-waiting {
+    display: flex;
+    align-items: center;
+    height: 2.25rem;
+    margin-top: 1.55rem;
+    padding: 0 0.5rem;
+    background: #f7f7f7;
+    border: 1px dashed #c9c9c9;
+    border-radius: 0.375rem;
+    font-size: 0.78rem;
+    color: #aeacaa;
+    font-style: italic;
+}
+
+/* ── Inline validation errors ───────────────────────────── */
+.field-error-msg {
+    color: #c23934;
+    font-size: 0.75rem;
+    margin: 0.25rem 0 0 0;
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+}
+
+.field-error-msg::before {
+    content: '⚠';
+    font-size: 0.7rem;
+}
+
+/* ── Field type legend ──────────────────────────────────── */
+.type-legend {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4rem;
+    margin-top: 1rem;
+    padding: 0.625rem 0.875rem;
+    background: #f4f6fb;
+    border: 1px solid #dce3f0;
+    border-radius: 0.5rem;
+}
+
+/* ── Status / summary strip ─────────────────────────────── */
+.status-strip {
+    border-radius: 0.5rem;
+    background: linear-gradient(135deg, #eef4ff 0%, #f7f9fc 100%);
+    border: 1px solid #d8e3f3;
+    padding: 0.75rem 1rem;
+}
+
+.status-strip .slds-text-heading_small {
+    color: #16325c;
+}
+
+/* ── Choice step ────────────────────────────────────────── */
+.choice-card {
+    border-radius: 0.75rem;
+    border: 1px solid #e5e5e5;
+    background: #ffffff;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+}
+
+.choice-card h2 {
+    color: #16325c;
+}
+
+/* ── Action bar ─────────────────────────────────────────── */
+.action-bar {
+    border-radius: 0.5rem;
+    padding: 0.5rem 0.75rem;
+}
+
+/* ── Empty state ────────────────────────────────────────── */
+.empty-state {
+    border-radius: 0.5rem;
+    border: 1px dashed #d8dde6;
+    background: #fafbfc;
+}
+
+.empty-state lightning-icon {
+    opacity: 0.4;
+}
+
+/* ── Datatable wrapper ──────────────────────────────────── */
+.table-wrapper {
+    border-radius: 0.375rem;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+/* ── Modal ──────────────────────────────────────────────── */
+.slds-modal__container {
+    border-radius: 0.5rem;
+    overflow: hidden;
+}
+
+/* ── Progress indicator ─────────────────────────────────── */
+.progress-wrapper {
+    padding: 0.5rem 0 1rem 0;
+}
+
+/* ── Step transitions ───────────────────────────────────── */
+.step-content {
+    animation: fadeIn 0.25s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(4px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ── Filter Logic section ───────────────────────────────────── */
+.filter-logic-section {
+    border-top: 1px solid #e0e5ee;
+    padding-top: 1rem;
+}
+
+.filter-logic-header {
+    display: flex;
+    align-items: center;
+}
+
+.filter-logic-hint {
+    font-size: 0.76rem;
+    color: #706e6b;
+    font-style: italic;
+    padding: 0.4rem 0.75rem;
+    background: #f4f6fb;
+    border-left: 3px solid #0070d2;
+    border-radius: 0 0.25rem 0.25rem 0;
+    margin-bottom: 0.5rem;
+}
+
+.filter-logic-errors {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.3rem;
+    padding: 0.5rem 0.75rem;
+    background: #fff3f3;
+    border: 1px solid #f5a3a3;
+    border-radius: 0.375rem;
+    margin-top: 0.4rem;
+}
+
+.filter-logic-error-text {
+    white-space: pre-wrap;
+    /* renders \n as line break */
+    margin: 0;
+    font-size: 0.75rem;
+    color: #c23934;
+    line-height: 1.5;
+}
+
+.filter-logic-error-text::before {
+    content: none;
+    /* override the generic ⚠ prefix */
+}
+
+/* ── Responsive: stack filter grid on narrow screens ────── */
+@media (max-width: 600px) {
+    .filter-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .value-not-needed,
+    .value-waiting {
+        margin-top: 0;
+    }
+}

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+    <brand>
+        <headerColor>#225B04</headerColor>
+        <logo>Mass_Delete_Console</logo>
+        <logoVersion>1</logoVersion>
+        <shouldOverrideOrgTheme>false</shouldOverrideOrgTheme>
+    </brand>
+    <description>Mass Delete Console provides a centralized interface for selecting Salesforce objects, previewing records, and performing secure bulk deletions efficiently.</description>
+    <formFactors>Small</formFactors>
+    <formFactors>Large</formFactors>
+    <isNavAutoTempTabsDisabled>false</isNavAutoTempTabsDisabled>
+    <isNavPersonalizationDisabled>false</isNavPersonalizationDisabled>
+    <isNavTabPersistenceDisabled>false</isNavTabPersistenceDisabled>
+    <isOmniPinnedViewEnabled>false</isOmniPinnedViewEnabled>
+    <label>Mass Delete Console</label>
+    <navType>Standard</navType>
+    <tabs>Mass_Delete_Console</tabs>
+    <tabs>Mass_Delete_Log__c</tabs>
+    <uiType>Lightning</uiType>
+    <utilityBar>Mass_Delete_Console_UtilityBar</utilityBar>
+</CustomApplication>
